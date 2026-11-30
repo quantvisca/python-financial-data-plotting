@@ -1,3 +1,5 @@
+# THIS IS A FIRST VERSION OF MY MOST RECENT NOTEBOOKS
+
 #-----END---IMPORT---SECTION---------------------------------------------------
 
 import matplotlib.pyplot as plt
